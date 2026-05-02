@@ -1,1 +1,1 @@
-"# Impact_AI_Digital_Media" 
+# IMPACT OF AI ON DIGITAL MEDIA
